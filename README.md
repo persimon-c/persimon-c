@@ -4,8 +4,12 @@
 
 <img src="./profile.svg" width="100%" alt="SMON.OS profile of Simone Pauline M. Dagondon, Junior at UPLB. Mocha coffee, ice cream, purple, Minesweeper, Kabisado by IVOS. Hobbies: reading manga/hwa, playing Roblox, singing, driving, drawing." />
 
-### 🧩 installed_programs (•ᴗ•)
-
+<table>
+<tr>
+<th width="1010">🧩 installed_programs (•ᴗ•)</th>
+</tr>
+<tr>
+<td>
 <details open>
 <summary>📂 <b>languages</b></summary>
 <br>
@@ -20,7 +24,6 @@
 <img src="https://img.shields.io/badge/Dart-161b22?style=for-the-badge&logo=dart&logoColor=d2a8ff" alt="Dart" />
 <img src="https://img.shields.io/badge/Lua-161b22?style=for-the-badge&logo=lua&logoColor=d2a8ff" alt="Lua" />
 </details>
-
 <details open>
 <summary>📂 <b>web</b></summary>
 <br>
@@ -32,7 +35,6 @@
 <img src="https://img.shields.io/badge/Svelte-161b22?style=for-the-badge&logo=svelte&logoColor=d2a8ff" alt="Svelte" />
 <img src="https://img.shields.io/badge/Tailwind-161b22?style=for-the-badge&logo=tailwindcss&logoColor=d2a8ff" alt="Tailwind" />
 </details>
-
 <details>
 <summary>📂 <b>data</b></summary>
 <br>
@@ -41,7 +43,6 @@
 <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=d2a8ff" alt="MySQL" />
 <img src="https://img.shields.io/badge/Redis-161b22?style=for-the-badge&logo=redis&logoColor=d2a8ff" alt="Redis" />
 </details>
-
 <details>
 <summary>📂 <b>tools</b></summary>
 <br>
@@ -51,7 +52,6 @@
 <img src="https://img.shields.io/badge/Vim-161b22?style=for-the-badge&logo=vim&logoColor=d2a8ff" alt="Vim" />
 <img src="https://img.shields.io/badge/Qt-161b22?style=for-the-badge&logo=qt&logoColor=d2a8ff" alt="Qt" />
 </details>
-
 <details>
 <summary>📂 <b>systems</b></summary>
 <br>
@@ -60,14 +60,12 @@
 <img src="https://img.shields.io/badge/Mint-161b22?style=for-the-badge&logo=linuxmint&logoColor=d2a8ff" alt="Mint" />
 <img src="https://img.shields.io/badge/Arch-161b22?style=for-the-badge&logo=archlinux&logoColor=d2a8ff" alt="Arch" />
 </details>
-
 <details>
 <summary>📂 <b>creative</b></summary>
 <br>
 <img src="https://img.shields.io/badge/Blender-161b22?style=for-the-badge&logo=blender&logoColor=d2a8ff" alt="Blender" />
 <img src="https://img.shields.io/badge/Figma-161b22?style=for-the-badge&logo=figma&logoColor=d2a8ff" alt="Figma" />
 </details>
-
 <details>
 <summary>📂 <b>harness</b></summary>
 <br>
@@ -76,6 +74,11 @@
 <img src="https://img.shields.io/badge/dsh-161b22?style=for-the-badge" alt="dsh" />
 <img src="https://img.shields.io/badge/pi-161b22?style=for-the-badge" alt="pi" />
 </details>
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/persimon-c/persimon-c/output/snake.svg" width="100%" alt="A purple snake eating my contribution graph" />
 
 ```text
                           |\      _,,,---,,_
@@ -83,7 +86,5 @@
                       |,4-  ) )-,_. ,\ (  `'-'
                       '---''(_/--'  `-'\_)
 ```
-
-<img src="https://raw.githubusercontent.com/persimon-c/persimon-c/output/snake.svg" width="100%" alt="A purple snake eating my contribution graph" />
 
 <img src="https://komarev.com/ghpvc/?username=persimon-c&color=blueviolet&style=plastic&label=meow+count" alt="meow count" />
