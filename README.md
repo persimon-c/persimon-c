@@ -77,13 +77,13 @@
 <img src="https://img.shields.io/badge/pi-161b22?style=for-the-badge" alt="pi" />
 </details>
 
-<img src="https://raw.githubusercontent.com/persimon-c/persimon-c/output/snake.svg" width="100%" alt="A purple snake eating my contribution graph" />
-
 ```text
                           |\      _,,,---,,_
                  ZZZzz /,`.-'`'    -.  ;-;;,_
                       |,4-  ) )-,_. ,\ (  `'-'
                       '---''(_/--'  `-'\_)
 ```
+
+<img src="https://raw.githubusercontent.com/persimon-c/persimon-c/output/snake.svg" width="100%" alt="A purple snake eating my contribution graph" />
 
 <img src="https://komarev.com/ghpvc/?username=persimon-c&color=blueviolet&style=plastic&label=meow+count" alt="meow count" />
