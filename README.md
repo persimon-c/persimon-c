@@ -87,4 +87,4 @@
                       '---''(_/--'  `-'\_)
 ```
 
-<img src="https://komarev.com/ghpvc/?username=persimon-c&color=blueviolet&style=plastic&label=meow+count" alt="meow count" />
+<img src="https://komarev.com/ghpvc/?username=persimon-c&color=8957e5&style=for-the-badge&label=meow+count" alt="meow count" />
