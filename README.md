@@ -6,10 +6,10 @@
 
 <table>
 <tr>
-<th width="1010">🧩 installed_programs (•ᴗ•)</th>
+<th colspan="2" width="1010">🧩 installed_programs (•ᴗ•)</th>
 </tr>
 <tr>
-<td>
+<td width="50%" valign="top">
 <details open>
 <summary>📂 <b>languages</b></summary>
 <br>
@@ -24,17 +24,6 @@
 <img src="https://img.shields.io/badge/Dart-161b22?style=for-the-badge&logo=dart&logoColor=d2a8ff" alt="Dart" />
 <img src="https://img.shields.io/badge/Lua-161b22?style=for-the-badge&logo=lua&logoColor=d2a8ff" alt="Lua" />
 </details>
-<details open>
-<summary>📂 <b>web</b></summary>
-<br>
-<img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=d2a8ff" alt="Node.js" />
-<img src="https://img.shields.io/badge/Bun-161b22?style=for-the-badge&logo=bun&logoColor=d2a8ff" alt="Bun" />
-<img src="https://img.shields.io/badge/Hono-161b22?style=for-the-badge&logo=hono&logoColor=d2a8ff" alt="Hono" />
-<img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=d2a8ff" alt="React" />
-<img src="https://img.shields.io/badge/Vite-161b22?style=for-the-badge&logo=vite&logoColor=d2a8ff" alt="Vite" />
-<img src="https://img.shields.io/badge/Svelte-161b22?style=for-the-badge&logo=svelte&logoColor=d2a8ff" alt="Svelte" />
-<img src="https://img.shields.io/badge/Tailwind-161b22?style=for-the-badge&logo=tailwindcss&logoColor=d2a8ff" alt="Tailwind" />
-</details>
 <details>
 <summary>📂 <b>data</b></summary>
 <br>
@@ -42,15 +31,6 @@
 <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=d2a8ff" alt="MongoDB" />
 <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=d2a8ff" alt="MySQL" />
 <img src="https://img.shields.io/badge/Redis-161b22?style=for-the-badge&logo=redis&logoColor=d2a8ff" alt="Redis" />
-</details>
-<details>
-<summary>📂 <b>tools</b></summary>
-<br>
-<img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=d2a8ff" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=d2a8ff" alt="GitHub" />
-<img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=d2a8ff" alt="Docker" />
-<img src="https://img.shields.io/badge/Vim-161b22?style=for-the-badge&logo=vim&logoColor=d2a8ff" alt="Vim" />
-<img src="https://img.shields.io/badge/Qt-161b22?style=for-the-badge&logo=qt&logoColor=d2a8ff" alt="Qt" />
 </details>
 <details>
 <summary>📂 <b>systems</b></summary>
@@ -65,6 +45,28 @@
 <br>
 <img src="https://img.shields.io/badge/Blender-161b22?style=for-the-badge&logo=blender&logoColor=d2a8ff" alt="Blender" />
 <img src="https://img.shields.io/badge/Figma-161b22?style=for-the-badge&logo=figma&logoColor=d2a8ff" alt="Figma" />
+</details>
+</td>
+<td width="50%" valign="top">
+<details open>
+<summary>📂 <b>web</b></summary>
+<br>
+<img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=d2a8ff" alt="Node.js" />
+<img src="https://img.shields.io/badge/Bun-161b22?style=for-the-badge&logo=bun&logoColor=d2a8ff" alt="Bun" />
+<img src="https://img.shields.io/badge/Hono-161b22?style=for-the-badge&logo=hono&logoColor=d2a8ff" alt="Hono" />
+<img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=d2a8ff" alt="React" />
+<img src="https://img.shields.io/badge/Vite-161b22?style=for-the-badge&logo=vite&logoColor=d2a8ff" alt="Vite" />
+<img src="https://img.shields.io/badge/Svelte-161b22?style=for-the-badge&logo=svelte&logoColor=d2a8ff" alt="Svelte" />
+<img src="https://img.shields.io/badge/Tailwind-161b22?style=for-the-badge&logo=tailwindcss&logoColor=d2a8ff" alt="Tailwind" />
+</details>
+<details>
+<summary>📂 <b>tools</b></summary>
+<br>
+<img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=d2a8ff" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=d2a8ff" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=d2a8ff" alt="Docker" />
+<img src="https://img.shields.io/badge/Vim-161b22?style=for-the-badge&logo=vim&logoColor=d2a8ff" alt="Vim" />
+<img src="https://img.shields.io/badge/Qt-161b22?style=for-the-badge&logo=qt&logoColor=d2a8ff" alt="Qt" />
 </details>
 <details>
 <summary>📂 <b>harness</b></summary>
