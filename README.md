@@ -83,8 +83,8 @@
 <img src="https://raw.githubusercontent.com/persimon-c/persimon-c/output/snake.svg" width="100%" alt="A purple snake eating my contribution graph" />
 
 ```text
-                          |\      _,,,---,,_
-                 ZZZzz /,`.-'`'    -.  ;-;;,_
+                          |\      _,,,---,,_ 
+                 ZZZzz /,`.-'`'    -.  ;-;;,_                    i wanna eat ur pancreas
                       |,4-  ) )-,_. ,\ (  `'-'      
                       '---''(_/--'  `-'\_)      baby ghast world domination
 ```
